@@ -1,0 +1,29 @@
+# Model AI & runtime llama.cpp (nặng, không commit lên GitHub)
+models/
+tools/llama/
+*.gguf
+*.part
+
+# Dữ liệu tài khoản & trình duyệt nhạy cảm
+data/
+data/profiles/
+data/data.db
+*.db
+*.key
+
+# Môi trường ảo & cache Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Đóng gói PyInstaller & bản phát hành
+build/
+dist/
+*.spec
+!FB-Multi-Manager.spec
+release/
+
+# Biến môi trường
+.env
+.env.*

@@ -1,0 +1,4 @@
+# Hiện tại KHÔNG cần cài thêm thư viện Python nào cho tính năng AI cục bộ.
+# Ứng dụng gọi tiến trình con llama-server.exe (đặt trong tools/llama/)
+# qua HTTP cục bộ bằng thư viện chuẩn urllib.request của Python.
+# Xem hướng dẫn tải runtime llama.cpp và model GGUF trong README.md.

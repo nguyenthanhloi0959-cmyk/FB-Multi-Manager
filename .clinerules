@@ -1,0 +1,19 @@
+# CRITICAL RULES FOR LOCAL MODEL (AVOID JSON TOOL ERRORS)
+
+1. **NEVER write large files in a single tool call.**
+   - Maximum ~80 lines of code per `editor` / `write_to_file` call.
+   - Always split complex files (especially GUI like `ui/app.py`) into small, logical parts:
+     * Step 1: Create the file with imports and basic class/window skeleton.
+     * Step 2: Add one tab or one method at a time using incremental edits.
+
+2. **Strictly escape JSON payloads.**
+   - When calling any file-editing tool, ensure all embedded double quotes (`"`), backslashes (`\`), and newlines (`\n`) are properly escaped.
+   - Prefer single quotes (`'`) for simple strings inside Python code when possible to reduce quote-escaping errors.
+
+3. **Two-strike fallback rule.**
+   - If a tool call fails with `invalid JSON arguments` **ONCE**, immediately split the code into smaller chunks (under 50 lines) before retrying.
+   - If it fails **TWICE** on the same file, **STOP** calling the file-editing tool immediately. Instead, output the complete Python code directly in a markdown code block in the chat so the user can copy-paste it.
+
+4. **Windows environment awareness.**
+   - Always use the local virtual environment interpreter: `.\.venv\Scripts\python.exe`
+   - Never assume `uv` is in the global PATH without checking.
