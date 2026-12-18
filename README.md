@@ -36,6 +36,7 @@ python main.py
    - Model sử dụng: `Qwen2.5-0.5B-Instruct-GGUF` (bản `Q4_K_M`, khoảng **400–500 MB**).
    - Đặt file tại: `models/qwen2.5-0.5b-instruct-q4_k_m.gguf`.
    - Khi bấm **`✨ Sửa lại bằng AI`** trong app lần đầu mà chưa có model, app sẽ hỏi xác nhận và tự tải file về đúng `models/`.
+     
 !!Lưu ý nho nhỏ vì là bản đầu tiên nên AI chỉnh sửa vẫn chưa hoàn thiện chỉ thêm vào test bản Beta nên dừng kỳ vọng về nút "sửa bằng AI"
 
 ## Cài đặt Cloudflare WARP (tùy chọn)
